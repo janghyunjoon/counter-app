@@ -1,11 +1,14 @@
+
+
 import Controller from './components/Controller'
+import Viewer from './components/Viewer'
 import { useState } from 'react'
 function App() {
 
-  const { count, setCount } = useState(0)
+  const [count, setCount]=useState(0)
 
-  const onclickButton=(Value)=>{
-    setCount(countValue)
+  const onClickButton=(value)=>{
+    setCount(count+value)
   }
 
   return (
@@ -13,11 +16,10 @@ function App() {
       <h1>Simple Counter</h1>
 
       <section>
-        <Viewer count={count} />
+        <Viewer count={count}/>
       </section>
-
       <section>
-        <Controller />
+        <Controller onClickButton={onClickButton}/>
       </section>
     </div>
   )
