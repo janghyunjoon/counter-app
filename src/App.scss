@@ -1,20 +1,21 @@
-$bg-color:#eee;
+$bg-color:#ececec;
 $button-bg:#fff;
 $hover-button-bg:yellow;
-
-.App{
-    padding:20px;
+.App {
+    padding: 20px;
     max-width: 600px;
     text-align: center;
     margin: auto;
-    section{
-        background-color: aliceblue;
-        border: 1px solid #eee;
+
+    >section {
+        background-color:$bg-color;
+        border: 1px solid $bg-color;
         padding: 20px;
-        &:first-child{
+
+        &:first-of-type {
             margin-bottom: 20px;
         }
-        button{
+        button {
             padding: 10px 15px;
             margin: 0 2px;
             border: none;
@@ -22,8 +23,8 @@ $hover-button-bg:yellow;
             border-radius: 5px;
             background-color: $button-bg;
             cursor: pointer;
-            &:hover{
-                background-color: $hover-buuton-bg;
+            &:hover {
+                background-color: $hover-button-bg;
             }
         }
     }
